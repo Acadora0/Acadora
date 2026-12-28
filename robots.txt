@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Replace acadora.netlify.app after choosing and connecting your real domain.
+Sitemap: https://acadora.netlify.app/sitemap.xml

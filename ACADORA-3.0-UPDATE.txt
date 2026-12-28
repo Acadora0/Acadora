@@ -1,0 +1,30 @@
+ACADORA 3.0 — TOPIC SEARCH + AI TEACHER FOUNDATION
+
+NEW: SUBJECT TOPIC SEARCH
+- Every subject page now has its own live topic search field.
+- Search results update as the learner types.
+- Search is restricted to the currently selected subject and class; changing the class refreshes the topic list and search scope.
+- Selecting a result opens the existing lesson page for that exact topic.
+- Empty searches show a clear no-results message.
+
+NEW: ACADORA AI TEACHER
+- Added a dedicated AI Teacher page in the student portal navigation.
+- Learners can select JSS1–SS3, a subject and an optional topic.
+- Includes quick prompts for learning a topic, practical lessons, exam preparation and exam FAQs.
+- Conversation context is retained during the current page session and recent turns are sent to the tutor for continuity.
+- The tutor is instructed to teach step by step, show calculation working, explain volumetric analysis concepts and apparatus, and distinguish AI-generated exam practice from official past questions.
+- The actual AI call is routed through a Netlify serverless function. The OpenAI API key is never included in browser JavaScript.
+- Model is configurable with ACADORA_AI_MODEL; default is gpt-4.1. Provider usage is billed separately and not unlimited.
+- See AI-SETUP.md for secure deployment configuration and production safeguards.
+
+PRESERVED
+- Existing Acadora layout, subjects, lesson content, diagrams, quiz banks, flashcards, progress, membership and payment-demo sections remain in place.
+- No OPay/payment integration was added or altered.
+- No live website was changed by creating this offline package.
+
+IMPORTANT STATUS
+- Topic search is fully client-side and can work immediately after deployment.
+- The AI Teacher screen is linked from the Explore subjects heading. On mobile, a full-width Open Acadora AI Tutor button also appears directly below the introduction. Live responses require OPENAI_API_KEY to be configured as a Netlify environment variable and a new deploy.
+- Before public launch, add authenticated student accounts, durable per-user rate limiting, abuse monitoring, privacy/retention controls and a clear AI usage policy. Configure spending alerts/limits with the API account owner.
+- AI-generated exam practice must not be described as official JAMB, WAEC or NECO past questions. Curriculum content still requires review against current official syllabuses and qualified teachers.
+- Actual laboratory experiments must be teacher-supervised in an approved school laboratory.
